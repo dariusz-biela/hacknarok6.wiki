@@ -12,8 +12,10 @@ Grupy w konekretnych miejscach
 
 ui
 mapa 
+
 - znaczniki postów 
 - znacznik pozycji 
+
 liste grup w okolicy 
 widok postów
 post ma tekst i + - 
